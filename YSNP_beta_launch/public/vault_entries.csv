@@ -1,0 +1,4 @@
+entry_id,user_id,website,username,password,notes,category
+1,1,Netflix,user@netflix.com,Netflix123!,Family plan,Social
+2,1,Gmail,user@gmail.com,GmailPass456,Work email,Work
+3,1,Amazon,user@amazon.com,Amazon789!,Prime account,Shopping
